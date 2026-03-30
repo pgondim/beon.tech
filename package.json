@@ -1,0 +1,22 @@
+{
+  "name": "beon.tech",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx playwright test",
+    "ui": "npx playwright test --project=ui",
+    "api": "npx playwright test --project=api",
+    "start:ui": "npx playwright test --ui",
+    "ui:ui": "npx playwright test --project=ui --ui",
+    "api:ui": "npx playwright test --project=api --ui",
+    "report": "npx playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0"
+  }
+}
